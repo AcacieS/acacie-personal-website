@@ -38,7 +38,9 @@ export default function AboutView({ animClass, onNavigate, onJumpCategory }) {
               </p>
             ))}
 
-            <p className="editorial-quote about-profile__quote">“{identity.quote}”</p>
+            {about.showQuote && (
+              <p className="editorial-quote about-profile__quote">“{identity.quote}”</p>
+            )}
           </div>
 
           <TechnicalDomains skills={skillsData} onOpenCategory={onJumpCategory} />

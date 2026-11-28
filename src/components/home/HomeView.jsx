@@ -1,6 +1,6 @@
 import siteConfig from '@src/data/siteConfig.json';
 import experiencesData from '@src/data/experiences.json';
-import { findProject, getTotalProjectCount } from '@src/data/projects';
+import { findProjectWithCategory, getTotalProjectCount } from '@src/data/projects';
 import HeroWindow from './HeroWindow';
 import ExperiencePreviewCard from './ExperiencePreviewCard';
 import FeaturedWorksCard from './FeaturedWorksCard';
@@ -13,8 +13,8 @@ export default function HomeView({ animClass, onNavigate, onJumpProject }) {
 
   const featuredItems = (home.featuredWorks || [])
     .map((entry) => {
-      const project = findProject(entry.category, entry.projectId);
-      return project ? { ...entry, project } : null;
+      const found = findProjectWithCategory(entry.category, entry.projectId);
+      return found ? { ...entry, category: found.category, project: found.project } : null;
     })
     .filter(Boolean);
 
@@ -23,6 +23,7 @@ export default function HomeView({ animClass, onNavigate, onJumpProject }) {
       <HeroWindow
         identity={identity}
         description={home.description}
+        showQuote={home.showQuote}
         totalProjects={totalProjects}
         onNavigate={onNavigate}
       />

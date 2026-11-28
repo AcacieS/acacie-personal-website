@@ -27,10 +27,15 @@ export default function ProjectCard({ project, onOpen }) {
 
         <h3 className="font-editorial project-card__title">{project.title}</h3>
 
-        <div className="project-card__subtitle">
-          {project.subtitle ? `${project.subtitle} · ` : ''}
-          <span className="font-tech">{project.language}</span>
-        </div>
+        {project.subtitle && (
+          <div className="project-card__subtitle">{project.subtitle}</div>
+        )}
+
+        {project.language && (
+          <div className="project-card__language-row">
+            <span className="badge-sage project-card__language">{project.language}</span>
+          </div>
+        )}
       </div>
 
       <div className="row-between project-card__footer">

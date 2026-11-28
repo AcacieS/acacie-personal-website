@@ -22,5 +22,25 @@ export function getTotalProjectCount() {
 
 export function findProject(categoryKey, projectId) {
   const list = PROJECTS_BY_CATEGORY[categoryKey] || [];
-  return list.find((project) => project.id === projectId) || null;
+  const exact = list.find((project) => project.id === projectId);
+  if (exact) return exact;
+
+  // Fallback across all categories in case a category key was renamed
+  for (const category of PROJECT_CATEGORIES) {
+    const match = category.items.find((project) => project.id === projectId);
+    if (match) return match;
+  }
+  return null;
+}
+
+export function findProjectWithCategory(categoryKey, projectId) {
+  const list = PROJECTS_BY_CATEGORY[categoryKey] || [];
+  const exact = list.find((project) => project.id === projectId);
+  if (exact) return { category: categoryKey, project: exact };
+
+  for (const category of PROJECT_CATEGORIES) {
+    const match = category.items.find((project) => project.id === projectId);
+    if (match) return { category: category.key, project: match };
+  }
+  return null;
 }

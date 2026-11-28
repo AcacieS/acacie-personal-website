@@ -2,28 +2,27 @@
   "identity": {
     "monogram": "AS",
     "name": "Acacie Song",
-    "role": "Software & Gameplay Engineer",
-    "schoolBadge": "McGill University · B.Sc. Computer Science",
-    "location": "Montreal, QC",
-    "quote": "To me, coding is a form of art: taking an idea and turning it into something real.",
+    "role": "Software Developer",
+    "quote": "To me, coding is a form of art: it's about taking an idea and turning it into something real.",
     "footerLocation": "McGill CS · Montreal"
   },
   "home": {
-    "description": "Building gameplay systems, full-stack web apps, and low-level infrastructure—from C++ & GSC features on **Call of Duty** at Beenox to cloud software at **Ericsson** and 21+ hackathons & game jams.",
+    "description": "Hey there!\nI'm Acacie, a Computer Science student at McGill who loves coding, building things, and challenging myself.\nI've joined 21+ competitions like hackathons, game jams, and capture-the-flag, worked on all kinds of projects,\nand I'm always messing around with new ideas and technologies, constantly pushing myself to create something better.",
+    "showQuote": true,
     "experiencePreviewCount": 2,
     "featuredWorks": [
       {
         "category": "Game",
         "projectId": "oio/ois..u",
         "tag": "Top-4 · $1k",
-        "shortTech": "AI Co-op · Unity C#",
+        "shortTech": "Unity · AI Co-op",
         "accent": "sienna"
       },
       {
         "category": "Fullstack",
         "projectId": "Okaraoke",
-        "tag": "Fullstack",
-        "shortTech": "Typescript · Python",
+        "tag": "Audio · Web",
+        "shortTech": "TS · Python",
         "accent": "sage"
       }
     ]
@@ -34,10 +33,11 @@
     "sectionLabel": "Profile",
     "heading": "Engineering meets craft.",
     "paragraphs": [
-      "I'm a Computer Science student at **McGill University** focused on gameplay programming, OS/distributed systems, and interactive web applications. Whether shipping C++ gameplay tasks on **Call of Duty**, building cloud software at **Ericsson**, or prototyping under game-jam deadlines, I care deeply about both engineering rigor and thoughtful craft."
+      "Hey there!\nI'm Acacie, a Computer Science student at McGill who loves coding, building things, and challenging myself.\nI've joined 21+ competitions like hackathons, game jams, and capture-the-flag, worked on all kinds of projects,\nand I'm always messing around with new ideas and technologies, constantly pushing myself to create something better."
     ],
+    "showQuote": true,
     "facts": [
-      { "label": "Education", "value": "McGill CS (2027)" },
+      { "label": "Education", "value": "McGill CS (2028)" },
       { "label": "Competitions", "value": "21+ Jams / Hacks / CTFs" },
       { "label": "Location", "value": "Montreal, Canada" }
     ]

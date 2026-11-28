@@ -48,7 +48,7 @@
     "highlight": "Trajectory Prediction",
     "language": "C++ / Blueprints (Unreal)",
     "date": "01/2026",
-    "img": "/Images/projects/woundTheWater.png",
+    "img": "/Images/projects/lightUp.png",
     "features": [
       "Implemented projectile motion and a real-time trajectory prediction system with curve visualization and landing indicators.",
       "Integrated lighting logic, particle effects, and 2D animation workflows within a 3D environment."
