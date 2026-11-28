@@ -60,35 +60,35 @@
   {
     "id": "tickAndStitch",
     "title": "Tick & Stitch",
-    "subtitle": "GMTK Game Jam Entry",
-    "highlight": "GMTK 2026",
+    "subtitle": "3D Casual Game",
+    "highlight": "Led a 14-person team during a 4-day game development project",
     "language": "C# (Unity)",
-    "date": "07/2026",
+    "date": "07/2026–08/2026",
     "img": "/Images/projects/tickAndStitch.GIF",
     "features": [
-      "Implemented **State Machine AI** enemy behaviors in Unity.",
-      "Built a randomized **BlackMarket** encounter and item system."
+      "Lead a **14-person team** over 4 days, coordinating tasks across **6 programmers, artists, and musicians**.",
+      "Implemented an **AI doctor using NavMesh and AI logic**, with context-dependent behaviors including navigation, surgery, idle, detecting player actions.",
+      "Developed a **black market system** that generated **body-part objectives** and updated progress based on the body parts collected by the player."
     ],
-    "links": [
-      "https://acaciesong.itch.io/tick-and-stitch",
-      "https://github.com/J-on-S/GMTK26"
-    ]
+    "links": []
   },
   {
     "id": "toWoundTheWaters",
     "title": "To Wound The Waters",
-    "subtitle": "2D Narrative Action",
-    "highlight": "4 month build",
+    "subtitle": "2D Puzzle Horror Game",
+    "highlight": "Procedurally generated fish inspection and mutation-detection gameplay",
     "language": "C# (Unity)",
-    "date": "01-04/2026",
-    "img": "/Images/projects/woundTheWater.png",
+    "date": "01/2026 - 04/2026",
+    "img": "/Images/projects/toWoundTheWaters.png",
     "features": [
-      "Built **State Machine AI** behaviors and combat states in Unity.",
-      "Implemented randomized **BlackMarket** progression elements."
+      "Developed a **Papers, Please-inspired puzzle horror game** with interactive fish inspection and mutation-detection gameplay.",
+      "Designed a **dynamic fish-body layering system** with difficulty scaling based on in-game days, randomly generating normal and mutated body parts according to configurable parameters.",
+      "Implemented a **drag-and-drop system** for inspecting fish and applying mutation tags, with validation logic to determine whether the identified mutations were correct.",
+      "Built gameplay feedback and validation systems to display correct or incorrect results and support the overall puzzle progression.",
+      "Polished and balanced **procedural generation and difficulty progression** to create a consistent gameplay experience."
     ],
     "links": [
-      "https://murashki.itch.io/to-wound-the-waters",
-      "https://github.com/AcacieS/GreatUnknown2D"
+      "https://murashki.itch.io/to-wound-the-waters"
     ]
   },
   {
@@ -249,17 +249,19 @@
     ]
   },
   {
-    "id": "timberingMind",
-    "title": "timbering Mind",
-    "subtitle": "3D Casual Puzzle Game",
-    "highlight": "Top 37% of 9,592 entries in a game jam",
+    "id": "timberedMind",
+    "title": "Timbered Mind",
+    "subtitle": "2D Adventure Combat Game",
+    "highlight": "Brackeys Game Jam project featuring FSM enemy AI and multi-phase boss combat",
     "language": "C# (Unity)",
-    "date": "07/2025 - 08/2025",
+    "date": "09/2024",
     "img": "/Images/projects/timberingMind.png",
     "features": [
-      "Built a **grid-based placement system** for interactive map design with intuitive drag-and-drop mechanics.",
-      "Implemented **real-time object validation** to detect correct placements and provide immediate gameplay feedback.",
-      "Ranked in the **top 37% of 9,592 entries** in a game jam."
+      "Created a **player vs. enemies combat game** with a multi-phase boss battle.",
+      "Developed **player attacks, hit detection, and enemy health tracking**.",
+      "Implemented **finite state machines (FSMs)** for enemy behaviors: attacking, fleeing, and following.",
+      "Designed **multi-phase boss mechanics** with unique abilities and dynamic helper spawns.",
+      "Added **tracking projectiles and area-damage projectiles** for enhanced gameplay dynamics."
     ],
     "links": [
       "https://acaciesong.itch.io/timbered-mind"
@@ -267,15 +269,16 @@
   },
   {
     "id": "pigToHuman",
-    "title": "pigToHuman",
-    "subtitle": "3D Casual Game",
-    "highlight": "Game build with students I taught",
+    "title": "Pig To Human",
+    "subtitle": "2D Game | Educational Game Jam",
+    "highlight": "**Mentored and coordinated students** to collaboratively develop a playable 2D Unity game",
     "language": "C# (Unity)",
-    "date": "01/2026",
+    "date": "12/2025",
     "img": "/Images/projects/pigToHuman.png",
     "features": [
-      "Built **State Machine AI** behaviors and combat states in Unity.",
-      "Implemented randomized **BlackMarket** progression elements."
+      "**Guided students through a game jam**, coordinating collaborative development across **game programming, art, and gameplay design** to deliver a playable 2D game.",
+      "**Mentored students in Unity development**, helping implement gameplay mechanics involving eating spawned animals and managing an increasingly hungry player.",
+      "**Coordinated the integration of code and visual assets**, helping students transform individual contributions into a cohesive, playable game."
     ],
     "links": [
       "https://acaciesong.itch.io/pig-to-human"
@@ -285,13 +288,14 @@
     "id": "messageBeyondSunDial",
     "title": "Message Beyond Sun Dial",
     "subtitle": "3D Casual Game",
-    "highlight": "Game build with students I taught",
+    "highlight": "Interactive letter-delivery gameplay featuring a handheld clock and on-demand map navigation",
     "language": "C# (Unity)",
-    "date": "01/2026",
+    "date": "01/2025",
     "img": "/Images/projects/messageBeyondSunDial.png",
     "features": [
-      "Built **State Machine AI** behaviors and combat states in Unity.",
-      "Implemented randomized **BlackMarket** progression elements."
+      "Developed a **3D letter-delivery gameplay experience** where players navigate a map to deliver letters to houses.",
+      "Implemented an **in-game clock system** featuring a handheld clock with continuously moving time indicators.",
+      "Designed an **interactive map system** allowing players to raise and view the map on demand to navigate their delivery routes."
     ],
     "links": [
       "https://acaciesong.itch.io/messenger-beyond-sun-dial"
@@ -300,14 +304,15 @@
   {
     "id": "mush",
     "title": "Mush",
-    "subtitle": "3D Casual Game",
-    "highlight": "Game build with students I taught",
+    "subtitle": "2D Platformer Puzzle Game",
+    "highlight": "Puzzle-platforming gameplay built around mushroom transformation, projection, and bounce mechanics",
     "language": "C# (Unity)",
-    "date": "01/2026",
+    "date": "08/2024",
     "img": "/Images/projects/mush.png",
     "features": [
-      "Built **State Machine AI** behaviors and combat states in Unity.",
-      "Implemented randomized **BlackMarket** progression elements."
+      "Developed a **2D platformer puzzle game** featuring a mushroom character with a projection-based movement mechanic.",
+      "Implemented a **character transformation mechanic** allowing the player to switch between mushroom form and projection form upon interacting with the ground.",
+      "Designed **bounce-based traversal mechanics**, allowing the player to land on their mushroom form to bounce and navigate puzzle levels."
     ],
     "links": [
       "https://acaciesong.itch.io/mush-gamejam"
@@ -316,14 +321,15 @@
   {
     "id": "revengeMother",
     "title": "Revenge Mother",
-    "subtitle": "3D Casual Game",
-    "highlight": "Game build with students I taught",
+    "subtitle": "Simulation Game",
+    "highlight": "Solo-developed game exploring gameplay programming, design, and visual art",
     "language": "C# (Unity)",
-    "date": "01/2026",
+    "date": "02/2024",
     "img": "/Images/projects/revengeMother.jpg",
     "features": [
-      "Built **State Machine AI** behaviors and combat states in Unity.",
-      "Implemented randomized **BlackMarket** progression elements."
+      "Solo-developed a beer-serving simulation game involving operating machines to prepare drinks and serve customers.",
+      "Implemented interactive machine mechanics and gameplay logic for drink preparation and customer service.",
+      "Explored **game art and visual design** to better understand how art assets, visual style, and gameplay interact in game development."
     ],
     "links": [
       "https://acaciesong.itch.io/the-revenge-mother"
@@ -331,15 +337,16 @@
   },
   {
     "id": "getOut",
-    "title": "get Out",
-    "subtitle": "3D Casual Game",
-    "highlight": "Game build with students I taught",
+    "title": "Get Out",
+    "subtitle": "3D Puzzle Game",
+    "highlight": "First game project, exploring gameplay programming and interactive puzzle design in Unity",
     "language": "C# (Unity)",
-    "date": "01/2026",
+    "date": "01/2024",
     "img": "/Images/projects/getOut.jpg",
     "features": [
-      "Built **State Machine AI** behaviors and combat states in Unity.",
-      "Implemented randomized **BlackMarket** progression elements."
+      "Developed a **3D puzzle game** where players collect **animated blocks** and place them in designated positions to unlock and progress through levels.",
+      "Implemented **interactive object mechanics** involving block collection, placement, and animation feedback to support puzzle progression.",
+      "Built my **first game project**, gaining hands-on experience in Unity game development, gameplay programming, and interactive level design."
     ],
     "links": [
       "https://weisrc.itch.io/get-out"
