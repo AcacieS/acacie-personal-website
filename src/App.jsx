@@ -1,19 +1,14 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import MainPage from './components/main-page/MainPage';
-import PortfolioPage from './components/portfolio-page/PortfolioPage';
-import './App.css';
+import FolioShell from './components/layout/FolioShell';
 
 function App() {
-    return (
-        <BrowserRouter>
-          <div className="app-container">
-            <Routes>
-                <Route path="/" element={<MainPage />} />
-                <Route path="/portfolio" element={<PortfolioPage />} />
-            </Routes>
-          </div>
-        </BrowserRouter>
-    );
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="*" element={<FolioShell />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
 export default App;

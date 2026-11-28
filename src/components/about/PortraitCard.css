@@ -1,0 +1,101 @@
+.portrait-card {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.portrait-card__arch {
+  height: 136px;
+  margin-bottom: 14px;
+  border-radius: 76px 76px 4px 4px;
+  border: 1px solid rgba(181, 154, 91, 0.65);
+  background: rgba(250, 246, 238, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.portrait-card__img {
+  width: 104px;
+  height: 104px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: rgba(250, 246, 238, 0.92);
+  padding: 5px;
+  box-shadow: 0 6px 18px rgba(24, 34, 24, 0.25);
+}
+
+.portrait-card__fallback-name {
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
+
+.portrait-card__fallback-monogram {
+  font-size: 12px;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+.portrait-card__facts {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.portrait-card__fact {
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.portrait-card__fact:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.portrait-card__fact-label {
+  opacity: 0.78;
+}
+
+.portrait-card__fact-value {
+  font-weight: 500;
+}
+
+.portrait-card__cta {
+  width: 100%;
+  margin-top: 14px;
+  padding: 8px 14px;
+  border-radius: 2px;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid rgba(230, 214, 174, 0.65);
+  background: rgba(250, 246, 238, 0.12);
+  color: #faf6ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.portrait-card__cta:hover {
+  background: rgba(250, 246, 238, 0.24);
+  border-color: #f3e5be;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(24, 34, 24, 0.28);
+}
+
+.portrait-card__cta-arrow {
+  display: inline-block;
+  transition: transform 0.28s ease;
+}
+
+.portrait-card__cta:hover .portrait-card__cta-arrow {
+  transform: translateX(4px);
+}

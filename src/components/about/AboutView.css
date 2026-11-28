@@ -1,0 +1,52 @@
+.about-view__grid {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.about-profile {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.about-profile__eyebrow {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--sage-deep);
+  margin-bottom: 5px;
+}
+
+.about-profile__heading {
+  font-size: clamp(1.35rem, 2.3vw, 1.7rem);
+  font-weight: 400;
+  margin: 0 0 8px;
+  color: var(--sienna-deep);
+}
+
+.about-profile__paragraph {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 10px;
+}
+
+.about-profile__quote {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+}
+
+@media (max-width: 1024px) {
+  .about-view__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .about-profile {
+    padding: 22px 20px;
+  }
+}

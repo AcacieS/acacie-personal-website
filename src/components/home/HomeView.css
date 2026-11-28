@@ -1,0 +1,18 @@
+.home-view {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.home-view__previews {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (max-width: 1024px) {
+  .home-view {
+    grid-template-columns: 1fr;
+  }
+}

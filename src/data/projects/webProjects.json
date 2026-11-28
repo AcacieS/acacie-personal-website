@@ -2,6 +2,8 @@
   {
     "id": "Okaraoke",
     "title": "OKaraoke",
+    "subtitle": "YouTube-to-Karaoke Pitch Scoring",
+    "highlight": "Real-Time Pitch Scoring",
     "language": "TypeScript, Python, Tailwind",
     "date": "11/2025",
     "img": "/Images/projects/okaraoke.png",
@@ -12,22 +14,59 @@
       "Matched **microphone input** to MIDI for real-time scoring."
     ],
     "complete-features": [
-        "Built OKaraoke, a website that turns YouTube videos links into a karaoke experience with lyric alignment and pitch scoring. ",
-        "Front-end: Developed animated Cover, Loading screen (Disk), and Scoring UI components with TypeScript, Tailwind, and DaisyUI. ",
-        "Implemented Python audio-processing with Aubio for MIDI conversion and pitch extraction. ",
-        "Analyzed microphone input and compared it to MIDI data for real-time pitch scoring."
+      "Built **OKaraoke**, a website that turns YouTube video links into a karaoke experience with lyric alignment and pitch scoring.",
+      "Front-end: Developed animated Cover, Loading screen (Disk), and Scoring **UI components** with TypeScript, Tailwind, and DaisyUI.",
+      "Implemented **Python audio-processing** with Aubio for MIDI conversion and pitch extraction.",
+      "Analyzed **microphone input** and compared it to MIDI data for real-time pitch scoring."
     ],
-    "pageLink":"/portfolio",
     "links": [
       "https://github.com/ol1oly/okaraoke",
       "https://devpost.com/software/okaraoke"
     ]
   },
   {
+    "id": "lifeMuseum",
+    "title": "Life Museum",
+    "subtitle": "AI-Powered Full-Stack Web",
+    "highlight": "AI-powered web app turning personal memories into museum exhibits",
+    "language": "JavaScript, React, Node.js, PostgreSQL, Prisma, Gemini API",
+    "date": "11/2026",
+    "img": "",
+    "features": [
+      "Built a full-stack AI web to turn personal memories into museum exhibits.",
+      "Integrated **Gemini API** to **generate exhibit titles, descriptions, and memory-driven visual styling** based on user-submitted memories.",
+      "Implemented **secure authentication** with bcrypt and persistent sessions.",
+      "Developed **REST APIs** and user-specific data persistence with **PostgreSQL**."
+    ],
+    "links": [
+      "https://github.com/AcacieS/Musem-Memory"
+    ]
+  },
+  {
+    "id": "taptation",
+    "title": "Taptation",
+    "subtitle": "Android Digital Wellbeing App",
+    "highlight": "AI-powered digital wellbeing app with distraction interception",
+    "language": "Kotlin, Cloudflare Workers AI",
+    "date": "11/2026",
+    "img": "/Images/projects/taptation.png",
+    "features": [
+      "Developed an Android overlay that intercepts users caught opening distracting apps via notification, with a post-catch flow to return to Taptation or continue with an additional **health penalty**.",
+      "Implemented **clean-time health regeneration**, per-app **Always Safe / Always Catch rules**, and debug settings.",
+      "Engineered **AI prompts and custom user criteria** to classify notifications as essential or non-essential."
+    ],
+    "links": [
+      "https://devpost.com/software/taptation?ref_content=user-portfolio&ref_feature=in_progress",
+      "https://github.com/kinsonchk/Taptation"
+    ]
+  },
+  {
     "id": "RubiksCube",
     "title": "Rubik's Cube Website",
-    "language": "HTML/CSS, Javascript",
-    "date": "id1",
+    "subtitle": "Interactive Group Theory Guide",
+    "highlight": "Algorithm Visualizer",
+    "language": "HTML/CSS, JavaScript",
+    "date": "2024",
     "img": "/Images/projects/doctor.png",
     "features": [
       "Built an interactive **Rubik's Cube** website with HTML, CSS, and JavaScript.",
@@ -35,14 +74,17 @@
       "Designed a responsive layout with **Flexbox**, images, and text.",
       "Explained **permutations and group theory** through interactive visuals."
     ],
-    "pageLink":"/portfolio",
-    "links": ["https://github.com/AcacieS/Rubiks_CubeWebsite"]
+    "links": [
+      "https://github.com/AcacieS/Rubiks_CubeWebsite"
+    ]
   },
   {
     "id": "RestroomFinder",
     "title": "Restroom Finder Web",
+    "subtitle": "Hackathon Travel Web App",
+    "highlight": "Figma → MVP",
     "language": "HTML/CSS",
-    "date": "id1",
+    "date": "Hackathon",
     "img": "/Images/projects/restroomFinder.png",
     "features": [
       "Built a **restroom-finder web app** with filters for cost, accessibility, and cleanliness.",
@@ -51,12 +93,13 @@
       "Delivered a working **MVP** in a hackathon."
     ],
     "complete-features": [
-        "Developed a web app to help travelers locate restrooms, filtering by cost, accessibility, cleanliness, and water availability.",
-        "Designed responsive frontend layout using HTML, CSS, and Flexbox, incorporating placeholders for map, water availability, and filter sections. ",
-        "Created UI mockups in Figma and translated designs into functional web pages. ",
-        "Participated in a hackathon environment, delivering a working MVP within limited time constraints. "
+      "Developed a web app to help travelers locate restrooms, filtering by **cost, accessibility, cleanliness, and water availability**.",
+      "Designed responsive frontend layout using **HTML, CSS, and Flexbox**, incorporating map, water availability, and filter sections.",
+      "Created UI mockups in **Figma** and translated designs into functional web pages.",
+      "Participated in a hackathon environment, delivering a working **MVP** within tight time constraints."
     ],
-    "pageLink":"/portfolio",
-    "links": ["https://devpost.com/software/find-toilet"]
+    "links": [
+      "https://devpost.com/software/find-toilet"
+    ]
   }
 ]

@@ -1,0 +1,38 @@
+.contact-card {
+  overflow: hidden;
+}
+
+.contact-card__banner {
+  padding: 20px 26px;
+  background: linear-gradient(125deg, #b44e39 0%, #8f3727 100%);
+  border-bottom: 1px solid var(--hairline-strong);
+  color: #faf6ee;
+}
+
+.contact-card__eyebrow {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+
+.contact-card__heading {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.contact-card__body {
+  padding: 24px 26px;
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 24px;
+}
+
+@media (max-width: 720px) {
+  .contact-card__body {
+    grid-template-columns: 1fr;
+    padding: 20px 18px;
+  }
+}

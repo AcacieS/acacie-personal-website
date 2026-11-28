@@ -1,31 +1,17 @@
 [
   {
-    "id": "tickAndStitch",
-    "title": "Tick & Stitch",
+    "id": "fightingGameRedRidingHood",
+    "title": "Fighting Game",
+    "subtitle": "1v1 Custom AI Combat",
+    "highlight": "Reusable State Machine",
     "language": "C# (Unity)",
-    "date": "07/2026",
-    "img": "/Images/projects/tickAndStitch.GIF",
+    "date": "08/2026",
+    "img": "/Images/projects/redRidingHood.png",
     "features": [
-        "Machine States AI",
-        "BlackMarket Random"
+      "Developed a 1v1 fighting game featuring a custom enemy AI with multiple attack behaviors, including grabbing, stunning, rolling, and charging.",
+      "Designed and implemented a reusable state machine system from scratch, supporting regular, sequential, and composite states, with a shared Context and Combo system for behavior transitions based on previous attack results.",
+      "Built customizable Requirement and Consideration systems to define, combine, and weight conditions, enabling the AI to dynamically select between available actions and behaviors."
     ],
-    "pageLink":"/portfolio",
-    "links": [
-      "https://acaciesong.itch.io/tick-and-stitch",
-      "https://github.com/J-on-S/GMTK26"
-    ]
-  },
-  {
-    "id": "toWoundTheWaters",
-    "title": "Wound The Waters",
-    "language": "C# (Unity)",
-    "date": "01-04/2026",
-    "img": "/Images/projects/woundTheWater.png",
-    "features": [
-        "Machine States AI",
-        "BlackMarket Random"
-    ],
-    "pageLink":"/portfolio",
     "links": [
       "https://murashki.itch.io/to-wound-the-waters",
       "https://github.com/AcacieS/GreatUnknown2D"
@@ -33,36 +19,331 @@
   },
   {
     "id": "oio/ois..u",
-    "title": "2D AI Co-op Puzzle",
+    "title": "oio/ois..u",
+    "subtitle": "2D AI Co-op Puzzle",
+    "highlight": "Top-4 Finalist · $1,000 USD",
     "language": "C# (Unity)",
     "date": "09/2025",
     "img": "/Images/projects/oisu.png",
     "features": [
-        "**Top-4 finalist**; won **$1,000 USD**.",
-        "Integrated an **AI NPC API** with adaptive personality.",
-        "Designed puzzles requiring **human-AI collaboration**, including identifying **poisonous flowers**.",
-        "Implemented contextual dialogue with **dynamic hints and responses**."
+      "**Top-4 finalist**; won **$1,000 USD**.",
+      "Integrated an **AI NPC API** with adaptive personality.",
+      "Designed puzzles requiring **human-AI collaboration**, including identifying **poisonous flowers**.",
+      "Implemented contextual dialogue with **dynamic hints and responses**."
     ],
     "complete-features": [
-        "Top-4 finalist; awarded $1,000 USD.", 
-        "Integrated an AI NPC API to simulate a cooperative AI partner with distinct personality and adaptive instructions. ",
-        "Designed point-and-click puzzles requiring human-AI collaboration, e.g., identifying poisonous flowers through player description.", 
-        "Implemented contextual dialogue system for AI partner, providing players with dynamic hints and emotional responses. "
+      "**Top-4 finalist**; awarded **$1,000 USD**.",
+      "Integrated an **AI NPC API** to simulate a cooperative AI partner with distinct personality and adaptive instructions.",
+      "Designed point-and-click puzzles requiring **human-AI collaboration**, e.g., identifying poisonous flowers through player description.",
+      "Implemented a contextual dialogue system for the AI partner, providing players with **dynamic hints and emotional responses**."
     ],
-    "pageLink":"/projects/portfolio",
-    "links": ["https://acaciesong.itch.io/oiooisu"]
+    "links": [
+      "https://acaciesong.itch.io/oiooisu"
+    ]
   },
   {
     "id": "UnrealLightUp",
-    "title": "3D Casual Game ",
-    "language": "(C++/Blueprints - Unreal)",
+    "title": "Light Up",
+    "subtitle": "3D Casual Game",
+    "highlight": "Trajectory Prediction",
+    "language": "C++ / Blueprints (Unreal)",
     "date": "01/2026",
     "img": "/Images/projects/woundTheWater.png",
     "features": [
-        "Implemented projectile motion and a real-time trajectory prediction system with curve visualization and landing indicators.",
-        "Integrated lighting logic, particle effects, and 2D animation workflows within a 3D environment. "
+      "Implemented projectile motion and a real-time trajectory prediction system with curve visualization and landing indicators.",
+      "Integrated lighting logic, particle effects, and 2D animation workflows within a 3D environment."
     ],
-    "pageLink":"/portfolio",
-    "links": ["https://github.com/AcacieS/LightUp"]
+    "links": [
+      "https://github.com/AcacieS/LightUp"
+    ]
+  },
+  {
+    "id": "tickAndStitch",
+    "title": "Tick & Stitch",
+    "subtitle": "GMTK Game Jam Entry",
+    "highlight": "GMTK 2026",
+    "language": "C# (Unity)",
+    "date": "07/2026",
+    "img": "/Images/projects/tickAndStitch.GIF",
+    "features": [
+      "Implemented **State Machine AI** enemy behaviors in Unity.",
+      "Built a randomized **BlackMarket** encounter and item system."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/tick-and-stitch",
+      "https://github.com/J-on-S/GMTK26"
+    ]
+  },
+  {
+    "id": "toWoundTheWaters",
+    "title": "To Wound The Waters",
+    "subtitle": "2D Narrative Action",
+    "highlight": "4 month build",
+    "language": "C# (Unity)",
+    "date": "01-04/2026",
+    "img": "/Images/projects/woundTheWater.png",
+    "features": [
+      "Built **State Machine AI** behaviors and combat states in Unity.",
+      "Implemented randomized **BlackMarket** progression elements."
+    ],
+    "links": [
+      "https://murashki.itch.io/to-wound-the-waters",
+      "https://github.com/AcacieS/GreatUnknown2D"
+    ]
+  },
+  {
+    "id": "herFeathersFire",
+    "title": "her feathers fire",
+    "subtitle": "2D Puzzle Game",
+    "highlight": "Published Build",
+    "language": "C# (Unity)",
+    "date": "01/2026",
+    "img": "/Images/projects/herFeathersFire.png",
+    "features": [
+      "Built **State Machine AI** behaviors and combat states in Unity.",
+      "Implemented randomized **BlackMarket** progression elements."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/her-feathers-fire"
+    ]
+  },
+  {
+    "id": "lostInHell",
+    "title": "Lost in Hell",
+    "subtitle": "2D Bullet Hell",
+    "highlight": "Bullet hell game with custom enemy AI and boss mechanics",
+    "language": "C# (Unity)",
+    "date": "01/2025 - 04/2025",
+    "img": "/Images/projects/lostInHell.png",
+    "features": [
+      "Built combat systems, including **player attacks**, projectile mechanics, hit detection, and enemy health.",
+      "Developed **Finite State Machine (FSM)** enemy AI for attacking, fleeing, and following behaviors.",
+      "Designed **3+ enemy types** and **2 mini-boss fights** with distinct attack patterns and mechanics.",
+      "Implemented boss mechanics featuring tracking and area-damage projectiles, slow effects, and helper spawns."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/lostinhell"
+    ]
+  },
+  {
+    "id": "htnAI",
+    "title": "Goal-Oriented Game AI (HTN)",
+    "subtitle": "AI Planning & Stealth Gameplay",
+    "highlight": "Custom Hierarchical Task Network (HTN) planner built from scratch",
+    "language": "C# (Unity)",
+    "date": "11/2025 - 12/2025",
+    "img": "",
+    "features": [
+      "Built a custom **HTN-based enemy AI** with perception, idle, foraging, and combat behaviors.",
+      "Implemented a **forward planner from scratch**, using world states, task preconditions, and postconditions to generate plans.",
+      "Developed **real-time plan visualization** to debug and observe AI task decomposition and execution.",
+      "Designed a **stealth-focused gameplay scenario** featuring invisibility, limited lives, and objectives to demonstrate emergent AI behavior."
+    ],
+    "links": [
+      "https://github.com/AcacieS/HTN_AI_NavMesh"
+    ]
+  },
+  {
+    "id": "lastEncore",
+    "title": "The Last Encore",
+    "subtitle": "2D Rhythm Mini Game",
+    "highlight": "Top 40% of 2,297 entries in a global game jam",
+    "language": "C# (Unity)",
+    "date": "08/2025",
+    "img": "/Images/projects/lastEncore.png",
+    "features": [
+      "Collaborated with an **11-person team** (7 artists, 1 sound designer, and 3 programmers) to develop a rhythm game.",
+      "Developed **3 rhythm-based mini-games**: follow-the-rhythm, repeat-the-rhythm, and 2-button piano tiles.",
+      "Engineered a reusable **Rhythm Manager** synchronized to BPM for precise timing and consistent gameplay across all mini-games.",
+      "Ranked in the **top 40% of 2,297 entries** in a global game jam."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/the-last-encore"
+    ]
+  },
+  {
+    "id": "noPeeking",
+    "title": "No Peeking",
+    "subtitle": "3D Horror Game",
+    "highlight": "Horror game built around randomized enemy interactions and defensive gameplay",
+    "language": "C# (Unity)",
+    "date": "12/2024",
+    "img": "/Images/projects/noPeeking.gif",
+    "features": [
+      "Designed and developed a **themed horror game** centered on defending yourself inside a washroom stall.",
+      "Implemented **randomized enemy behaviors**, including peeking, sliding phones, and reaching hands to create suspense.",
+      "Integrated **dynamic sound design** and interactive feedback, including pepper spray effects, to heighten tension."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/no-peeking"
+    ]
+  },
+  {
+    "id": "rvgPathfinding",
+    "title": "3D Reduced Visibility Graph & A* Pathfinding",
+    "subtitle": "3D Pathfinding Simulation",
+    "highlight": "Custom RVG and A* pathfinding with terrain-aware navigation",
+    "language": "C# (Unity)",
+    "date": "",
+    "img": "",
+    "features": [
+      "Built a **3D dynamic pathfinding system** using Reduced Visibility Graph (RVG) and **A* search from scratch** in Unity.",
+      "Generated **procedural obstacle layouts (8–12 obstacles)** and **6 terrain zones** with randomized movement costs (0.5–5.0).",
+      "Implemented **terrain- and agent-size-aware edge cost calculations** for cost-efficient pathfinding.",
+      "Optimized RVG using **graph splitting**, improving path efficiency by **15–25%** and enabling real-time navigation visualization."
+    ],
+    "links": [
+      "https://github.com/AcacieS/PathFinding_ReducedMapVisibility_Astar"
+    ]
+  },
+  {
+    "id": "chasingLight",
+    "title": "Chasing Light",
+    "subtitle": "3D Exploration Game",
+    "highlight": "4th place in Tencent Hackathon",
+    "language": "C# (Unity)",
+    "date": "08/2025",
+    "img": "/Images/projects/chasingLight.png",
+    "features": [
+      "Awarded **4th place** in the Tencent Hackathon among international teams.",
+      "Designed and implemented **custom VFX shaders** for terrain, water, grass, sparks, and fire.",
+      "Leveraged **Shader Graph** and **particle systems** to create immersive environmental effects."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/chasing-light"
+    ]
+  },
+  {
+    "id": "resize",
+    "title": "Res(E)ize",
+    "subtitle": "2D Mini Game",
+    "highlight": "GMTK Game Jam 2024 team project",
+    "language": "C# (Unity)",
+    "date": "08/2024",
+    "img": "/Images/projects/resize.png",
+    "features": [
+      "Collaborated with **2 other programmers** in a **13-person team** (9 artists, 1 sound designer) during GMTK Game Jam 2024.",
+      "Developed mechanics for **3 mini-games**: rebound platforms, 123 Freeze, and blade dodging.",
+      "Implemented gameplay systems, including a **coin mechanic**, game flow transitions, and animations.",
+      "Collaborated across disciplines to integrate gameplay mechanics into a cohesive player experience."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/reseize"
+    ]
+  },
+  {
+    "id": "aeki",
+    "title": "Aeki",
+    "subtitle": "3D Casual Puzzle Game",
+    "highlight": "Top 37% of 9,592 entries in a game jam",
+    "language": "C# (Unity)",
+    "date": "07/2025 - 08/2025",
+    "img": "/Images/projects/aeki.png",
+    "features": [
+      "Built a **grid-based placement system** for interactive map design with intuitive drag-and-drop mechanics.",
+      "Implemented **real-time object validation** to detect correct placements and provide immediate gameplay feedback.",
+      "Ranked in the **top 37% of 9,592 entries** in a game jam."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/aeki"
+    ]
+  },
+  {
+    "id": "timberingMind",
+    "title": "timbering Mind",
+    "subtitle": "3D Casual Puzzle Game",
+    "highlight": "Top 37% of 9,592 entries in a game jam",
+    "language": "C# (Unity)",
+    "date": "07/2025 - 08/2025",
+    "img": "/Images/projects/timberingMind.png",
+    "features": [
+      "Built a **grid-based placement system** for interactive map design with intuitive drag-and-drop mechanics.",
+      "Implemented **real-time object validation** to detect correct placements and provide immediate gameplay feedback.",
+      "Ranked in the **top 37% of 9,592 entries** in a game jam."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/timbered-mind"
+    ]
+  },
+  {
+    "id": "pigToHuman",
+    "title": "pigToHuman",
+    "subtitle": "3D Casual Game",
+    "highlight": "Game build with students I taught",
+    "language": "C# (Unity)",
+    "date": "01/2026",
+    "img": "/Images/projects/pigToHuman.png",
+    "features": [
+      "Built **State Machine AI** behaviors and combat states in Unity.",
+      "Implemented randomized **BlackMarket** progression elements."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/pig-to-human"
+    ]
+  },
+  {
+    "id": "messageBeyondSunDial",
+    "title": "Message Beyond Sun Dial",
+    "subtitle": "3D Casual Game",
+    "highlight": "Game build with students I taught",
+    "language": "C# (Unity)",
+    "date": "01/2026",
+    "img": "/Images/projects/messageBeyondSunDial.png",
+    "features": [
+      "Built **State Machine AI** behaviors and combat states in Unity.",
+      "Implemented randomized **BlackMarket** progression elements."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/messenger-beyond-sun-dial"
+    ]
+  },
+  {
+    "id": "mush",
+    "title": "Mush",
+    "subtitle": "3D Casual Game",
+    "highlight": "Game build with students I taught",
+    "language": "C# (Unity)",
+    "date": "01/2026",
+    "img": "/Images/projects/mush.png",
+    "features": [
+      "Built **State Machine AI** behaviors and combat states in Unity.",
+      "Implemented randomized **BlackMarket** progression elements."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/mush-gamejam"
+    ]
+  },
+  {
+    "id": "revengeMother",
+    "title": "Revenge Mother",
+    "subtitle": "3D Casual Game",
+    "highlight": "Game build with students I taught",
+    "language": "C# (Unity)",
+    "date": "01/2026",
+    "img": "/Images/projects/revengeMother.jpg",
+    "features": [
+      "Built **State Machine AI** behaviors and combat states in Unity.",
+      "Implemented randomized **BlackMarket** progression elements."
+    ],
+    "links": [
+      "https://acaciesong.itch.io/the-revenge-mother"
+    ]
+  },
+  {
+    "id": "getOut",
+    "title": "get Out",
+    "subtitle": "3D Casual Game",
+    "highlight": "Game build with students I taught",
+    "language": "C# (Unity)",
+    "date": "01/2026",
+    "img": "/Images/projects/getOut.jpg",
+    "features": [
+      "Built **State Machine AI** behaviors and combat states in Unity.",
+      "Implemented randomized **BlackMarket** progression elements."
+    ],
+    "links": [
+      "https://weisrc.itch.io/get-out"
+    ]
   }
+  
 ]

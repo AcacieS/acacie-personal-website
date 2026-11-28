@@ -1,0 +1,125 @@
+.tech-domains {
+  padding-top: 12px;
+  border-top: 1px solid var(--hairline);
+}
+
+.tech-domains__header {
+  margin-bottom: 8px;
+}
+
+.tech-domains__eyebrow {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.tech-domains__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.tech-domains__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 10px;
+  border-radius: 2px;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid var(--hairline-strong);
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--ink);
+  transition: all 0.22s ease;
+}
+
+.tech-domains__pill:hover {
+  background: #ffffff;
+  transform: translateY(-1.5px);
+  box-shadow: 0 4px 12px rgba(150, 59, 42, 0.14);
+}
+
+.tech-domains__pill.active {
+  background: var(--sienna-deep);
+  color: #faf6ee;
+  border-color: var(--sienna-deep);
+}
+
+.tech-domains__pill-logo {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  padding: 2px;
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.tech-domains__pill-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.tech-domains__detail {
+  padding: 12px 14px;
+  border-radius: 2px;
+  border: 1px solid var(--hairline);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.tech-domains__detail-logo {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.tech-domains__detail-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.tech-domains__detail-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.tech-domains__detail-top {
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.tech-domains__detail-title {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--sienna-deep);
+}
+
+.tech-domains__detail-tools {
+  font-size: 12px;
+  color: var(--sage-deep);
+}
+
+.tech-domains__detail-note {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+  margin: 0;
+}

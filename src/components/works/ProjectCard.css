@@ -1,0 +1,70 @@
+.project-card {
+  cursor: pointer;
+  padding: 16px;
+  border-radius: 2px;
+  border: 1px solid var(--hairline-strong);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow:
+    inset 0 0 0 3px var(--paper),
+    inset 0 0 0 3.8px rgba(181, 154, 91, 0.45),
+    0 6px 18px rgba(72, 26, 18, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background 0.24s ease, box-shadow 0.28s ease;
+}
+
+.project-card:hover {
+  background: #ffffff;
+  transform: translateY(-4px);
+  box-shadow:
+    inset 0 0 0 3px #ffffff,
+    inset 0 0 0 3.8px rgba(180, 78, 57, 0.55),
+    0 12px 26px rgba(72, 26, 18, 0.15);
+}
+
+.project-card__media {
+  margin-bottom: 12px;
+}
+
+.project-card__meta {
+  margin-bottom: 6px;
+}
+
+.project-card__date {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+
+.project-card__title {
+  font-size: 17.5px;
+  font-weight: 500;
+  margin: 4px 0;
+  color: var(--ink);
+}
+
+.project-card__subtitle {
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  margin-bottom: 14px;
+}
+
+.project-card__footer {
+  padding-top: 10px;
+  border-top: 1px solid var(--hairline);
+  font-size: 12.5px;
+  color: var(--sienna-deep);
+}
+
+.project-card:hover .project-card__cta {
+  text-decoration: underline;
+}
+
+.project-card__arrow {
+  display: inline-block;
+  transition: transform 0.22s ease;
+}
+
+.project-card:hover .project-card__arrow {
+  transform: translateX(3px);
+}

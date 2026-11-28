@@ -1,0 +1,67 @@
+.journey-list {
+  padding: 12px 14px;
+}
+
+.journey-list__header {
+  padding: 0 6px 6px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.journey-list--edu .journey-list__header {
+  border-bottom-color: var(--hairline-sage);
+}
+
+.journey-list__heading {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--sienna-deep);
+}
+
+.journey-list--edu .journey-list__heading {
+  color: var(--sage-deep);
+}
+
+.journey-list__count {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+
+.journey-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.journey-list__org {
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.journey-list__role {
+  font-size: 11.5px;
+  opacity: 0.82;
+  line-height: 1.25;
+}
+
+.journey-list__date {
+  font-size: 11.5px;
+  opacity: 0.8;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.journey-list__arrow {
+  opacity: 0;
+  display: inline-block;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.journey-item:hover .journey-list__arrow,
+.journey-item.active .journey-list__arrow {
+  opacity: 1;
+  transform: translateX(3px);
+}

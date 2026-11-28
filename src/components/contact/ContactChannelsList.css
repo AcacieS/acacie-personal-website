@@ -1,0 +1,72 @@
+.contact-channels {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 18px;
+  border-right: 1px solid var(--hairline);
+}
+
+.contact-channels__eyebrow {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.contact-channels__btn {
+  padding: 8px 12px;
+}
+
+.contact-channels__lead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-channels__logo {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  padding: 3px;
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.contact-channels__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.contact-channels__label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.contact-channels__arrow {
+  opacity: 0.7;
+  display: inline-block;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.journey-item:hover .contact-channels__arrow,
+.journey-item.active .contact-channels__arrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+@media (max-width: 720px) {
+  .contact-channels {
+    padding-right: 0;
+    padding-bottom: 16px;
+    border-right: none;
+    border-bottom: 1px solid var(--hairline);
+  }
+}

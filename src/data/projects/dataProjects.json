@@ -1,8 +1,10 @@
 [
   {
     "id": "SocialMediaAnnotation",
-    "title": "Social Media Data Annotation ",
-    "language": "Python - pandas",
+    "title": "Social Media Data Annotation",
+    "subtitle": "Movie Reception Taxonomy",
+    "highlight": "600+ Annotated Posts",
+    "language": "Python · pandas",
     "date": "12/2025",
     "features": [
       "Performed **open coding** on 200+ Reddit posts to design a **topic taxonomy**.",
@@ -10,23 +12,42 @@
       "Processed datasets using **Python** for CSV parsing, filtering, and splits.",
       "Supported analysis of **movie visibility and reception** through structured data."
     ],
-    "pageLink":"/portfolio",
-    "links":[
-        "https://github.com/wbohanw/COMP370FinalProj"
-    ] 
+    "links": [
+      "https://github.com/wbohanw/COMP370FinalProj"
+    ]
   },
   {
-    "id": "Okaraoke",
-    "title": "OKaraoke",
-    "language": "TypeScript, Python, Tailwind",
+    "id": "lifeMuseum",
+    "title": "Life Museum",
+    "subtitle": "AI-Powered Full-Stack Web",
+    "highlight": "AI-powered web app turning personal memories into museum exhibits",
+    "language": "JavaScript, React, Node.js, PostgreSQL, Prisma, Gemini API",
+    "date": "11/2026",
+    "img": "",
+    "features": [
+      "Built a full-stack AI web to turn personal memories into museum exhibits.",
+      "Integrated **Gemini API** to **generate exhibit titles, descriptions, and memory-driven visual styling** based on user-submitted memories.",
+      "Implemented **secure authentication** with bcrypt and persistent sessions.",
+      "Developed **REST APIs** and user-specific data persistence with **PostgreSQL**."
+    ],
+    "links": [
+      "https://github.com/AcacieS/Musem-Memory"
+    ]
+  },
+  {
+    "id": "OkaraokeData",
+    "title": "OKaraoke Pitch Pipeline",
+    "subtitle": "Audio-to-MIDI Analysis",
+    "highlight": "Signal Processing",
+    "language": "TypeScript, Python, Aubio",
     "date": "11/2025",
+    "img": "/Images/projects/okaraoke.png",
     "features": [
       "Built **OKaraoke**, a website turning YouTube links into karaoke with lyric alignment and pitch scoring.",
       "Developed animated **Cover, Loading, and Scoring UI** with TypeScript, Tailwind, and DaisyUI.",
       "Implemented **Python audio processing** with Aubio for MIDI conversion and pitch extraction.",
       "Compared **microphone input** to MIDI data for real-time pitch scoring."
     ],
-    "pageLink":"/portfolio",
     "links": [
       "https://github.com/ol1oly/okaraoke",
       "https://devpost.com/software/okaraoke"
@@ -35,14 +56,17 @@
   {
     "id": "ScrapingTrendingNew",
     "title": "Web Scraping Trending News",
-    "language": "Python - BeautifulSoup",
+    "subtitle": "Cached Extraction Pipeline",
+    "highlight": "1h HTML Cache",
+    "language": "Python · BeautifulSoup",
     "date": "11/2025",
     "features": [
       "Built a **Python scraper** using requests and BeautifulSoup to extract 5 trending news articles.",
       "Implemented **HTML caching** with 1-hour expiry and custom User-Agent headers.",
       "Parsed and cleaned article data into a structured **JSON output**."
     ],
-    "pageLink":"/portfolio",
-    "links": ["https://github.com/AcacieS/Web_Scarping_TrendingNews_ArticleInfo"]
+    "links": [
+      "https://github.com/AcacieS/Web_Scarping_TrendingNews_ArticleInfo"
+    ]
   }
 ]

@@ -2,7 +2,9 @@
   {
     "id": "DemandPaging",
     "title": "Demand Paging Simulation",
-    "language": "Memory Management Module (C)",
+    "subtitle": "OS Memory Management Module",
+    "highlight": "~30% Fewer Page Faults",
+    "language": "C",
     "date": "04/2025",
     "features": [
       "Added **demand paging** to a simulated OS shell, loading pages on demand.",
@@ -10,12 +12,15 @@
       "Handled **page faults**, process interruption, and virtual-to-physical mapping with 40+ tests.",
       "Enabled **memory sharing** and extended program loading with paging support."
     ],
-    "pageLink":"/portfolio",
-    "links": ["https://github.com/AcacieS/Demand-Paging-Simulation"]
+    "links": [
+      "https://github.com/AcacieS/Demand-Paging-Simulation"
+    ]
   },
   {
     "id": "DistributedDNS",
     "title": "Distributed DNS Cache System",
+    "subtitle": "Multi-Policy Routing & Caching",
+    "highlight": "~35% Lower Latency",
     "language": "C++",
     "date": "03-04/2025",
     "features": [
@@ -24,28 +29,32 @@
       "Developed **distributed DNS managers** for dynamic load balancing and automatic entry redistribution.",
       "Ensured runtime safety with **exception handling, cache synchronization, and memory-safe allocation**."
     ],
-    "pageLink":"/portfolio",
-    "links": ["https://github.com/AcacieS/Distributed-DNS-Cache-System"]
+    "links": [
+      "https://github.com/AcacieS/Distributed-DNS-Cache-System"
+    ]
   },
   {
-    "id": "project3",
-    "title": "Optimization and Implementation of the Tower of Hanoi",
+    "id": "TowerOfHanoiMIPS",
+    "title": "Tower of Hanoi Optimization",
+    "subtitle": "Cache-Aware Assembly",
+    "highlight": "MARS Cache Profiling",
     "language": "MIPS Assembly",
     "date": "11/2024",
     "features": [
-      "Developed **recursive and non-recursive solutions** for the Tower of Hanoi puzzle",
+      "Developed **recursive and non-recursive solutions** for the Tower of Hanoi puzzle.",
       "Implemented efficient **cache management and memory access** techniques for both algorithms.",
       "Utilized **MARS tools** to measure performance, including cache misses, memory accesses, and instruction count.",
       "Conducted performance analysis with different **cache configurations** to optimize execution speed."
     ],
-    "pageLink":"/portfolio",
     "links": [
       "https://github.com/AcacieS/Optimization-and-Implementation-of-the-Tower-of-Hanoi-in-MIPS-Assembly"
     ]
   },
   {
     "id": "CSVBackend",
-    "title": "CSV-Backend Database Development",
+    "title": "CSV-Backend Database",
+    "subtitle": "Lightweight Storage Engine",
+    "highlight": "Custom CLI & I/O",
     "language": "C",
     "date": "03/2024",
     "features": [
@@ -54,7 +63,8 @@
       "Designed a **command-line interface (CLI)** for user interaction, handling command parsing, validation, and error recovery.",
       "Managed **dynamic memory allocation and resizing** with malloc/realloc to support growing datasets efficiently."
     ],
-    "pageLink":"/portfolio",
-    "links": ["https://github.com/AcacieS/CSV-BackedDatabaseC"]
+    "links": [
+      "https://github.com/AcacieS/CSV-BackedDatabaseC"
+    ]
   }
 ]

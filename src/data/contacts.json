@@ -1,32 +1,47 @@
 [
-    {
-        "id": "Github",
-        "name": "GitHub",
-        "img": "/Images/Contacts/github.webp",
-        "link": "https://github.com/AcacieS"
-    },
-    {
-        "id": "itch",
-        "name": "Itch",
-        "img": "/Images/Contacts/itch.svg",
-        "link": "https://acaciesong.itch.io"
-    },
-    {
-        "id": "linkedin",
-        "name": "LinkedIn",
-        "img": "/Images/Contacts/linkedln.png",
-        "link": "https://www.linkedin.com/in/acacie-song"
-    },
-    {
-        "id": "Mail",
-        "name": "Mail",
-        "img": "/Images/Contacts/mail.png",
-        "reference": "acaciesong@gmail.com"
-    },
-    {
-        "id": "Phone",
-        "name": "Phone",
-        "img": "/Images/Contacts/phone.png",
-        "reference": "+1 (438)876-8826"
-    }
+  {
+    "id": "Mail",
+    "name": "Email",
+    "img": "/Images/Contacts/mail.png",
+    "reference": "acaciesong@gmail.com",
+    "link": "mailto:acaciesong@gmail.com",
+    "copyLabel": "Copy Email",
+    "note": "Best for internships, engineering roles, and collaborations."
+  },
+  {
+    "id": "Github",
+    "name": "GitHub",
+    "img": "/Images/Contacts/github.webp",
+    "reference": "github.com/AcacieS",
+    "link": "https://github.com/AcacieS",
+    "copyLabel": "Copy Link",
+    "note": "Source code across C++, C#, TypeScript, C, Java, and Python."
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "img": "/Images/Contacts/linkedln.png",
+    "reference": "linkedin.com/in/acacie-song",
+    "link": "https://www.linkedin.com/in/acacie-song",
+    "copyLabel": "Copy Link",
+    "note": "Full work history, education, and professional updates."
+  },
+  {
+    "id": "itch",
+    "name": "Itch.io",
+    "img": "/Images/Contacts/itch.svg",
+    "reference": "acaciesong.itch.io",
+    "link": "https://acaciesong.itch.io",
+    "copyLabel": "Copy Link",
+    "note": "Playable builds from game jams and Unity prototypes."
+  },
+  {
+    "id": "Phone",
+    "name": "Phone",
+    "img": "/Images/Contacts/phone.png",
+    "reference": "+1 (438) 876-8826",
+    "link": "tel:+14388768826",
+    "copyLabel": "Copy Phone",
+    "note": "Montreal, QC (EST/EDT)."
+  }
 ]

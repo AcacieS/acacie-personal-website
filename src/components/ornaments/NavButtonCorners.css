@@ -1,0 +1,19 @@
+.nav-btn-corner {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  pointer-events: none;
+  color: var(--sienna);
+  opacity: 0.72;
+  transition: color 0.22s ease, opacity 0.22s ease;
+}
+
+.nav-window-btn.active .nav-btn-corner {
+  color: #faf6ee;
+  opacity: 0.95;
+}
+
+.nav-btn-corner--tl { top: 4px; left: 4px; }
+.nav-btn-corner--tr { top: 4px; right: 4px; transform: scaleX(-1); }
+.nav-btn-corner--bl { bottom: 4px; left: 4px; transform: scaleY(-1); }
+.nav-btn-corner--br { bottom: 4px; right: 4px; transform: scale(-1); }

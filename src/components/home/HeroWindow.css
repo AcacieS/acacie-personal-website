@@ -1,0 +1,57 @@
+.hero-window {
+  padding: 32px 34px;
+}
+
+.hero-window__meta {
+  margin: 0 -10px 20px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  border-radius: 2px;
+}
+
+.hero-window__school {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+}
+
+.hero-window__location {
+  font-size: 12px;
+  color: var(--sienna-deep);
+}
+
+.hero-window__name {
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+  color: var(--sienna-deep);
+  line-height: 1.1;
+}
+
+.hero-window__role {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--sage-deep);
+  margin-bottom: 16px;
+}
+
+.hero-window__description {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+  margin: 0 0 20px;
+}
+
+.hero-window__quote {
+  margin: 0 0 24px;
+  font-size: 14.5px;
+}
+
+@media (max-width: 720px) {
+  .hero-window {
+    padding: 24px 20px;
+  }
+}

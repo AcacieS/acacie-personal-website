@@ -1,0 +1,42 @@
+.project-media-frame {
+  height: 124px;
+  border-radius: 2px;
+  padding: 7px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.project-media-frame--tall {
+  height: 210px;
+}
+
+.project-media-frame__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1px;
+  display: block;
+}
+
+.project-media-frame__fallback {
+  padding: 0 10px;
+}
+
+.project-media-frame__title {
+  font-size: 14px;
+  color: var(--sienna-deep);
+  margin-bottom: 4px;
+}
+
+.project-media-frame--tall .project-media-frame__title {
+  font-size: 18px;
+}
+
+.project-media-frame__caption {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}

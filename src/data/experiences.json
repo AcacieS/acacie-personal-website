@@ -1,45 +1,53 @@
 [
-    {
-        "id": "Ericsson",
-        "img": "/Images/Companies/ericsson.png",
-        "companyName": "Ericsson Canada Inc.",
-        "title":"Software Developer Intern (TypeScript, Node.js,  Kubernetes)",
-        "date": "09-12/2026",
-        "features": [
-        ]
-    },
-    {
-        "id": "Beenox",
-        "img": "/Images/Companies/beenox.jpg",
-        "companyName": "Beenox (Activision) - Call of Duty",
-        "title":"Gameplay Programmer Intern (C++, GSC)",
-        "date": "01-08/2026",
-        "features": [
-            "Implemented gameplay features in C++ and GSC across 18 tasks for upcoming and live Call of Duty titles within a large, shared codebase.",
-            "Extended and integrated existing gameplay systems, collaborating with QA to debug and fix bugs across C++ systems and GSC scripts."
-        ]
-    },
-    
-    {
-        "id": "Teacher",
-        "img": "/Images/doctor.png",
-        "companyName": "Jihao Studio",
-        "title":"Game Development Instructor (Contract)",
-        "date": "09-12/2026",
-        "features": [
-            "Taught students fundamental programming and 2D game development platformer using Unity and C#.",
-            "Mentored and collaborated with students during a game jam to build a 2D horror platformer."
-        ]
-    },
-    {
-        "id": "Otakuthon",
-        "img": "/Images/Companies/otakuthon.jpg",
-        "companyName": "Otakuthon",
-        "title":"Web Developer (Volunteer)",
-        "date": "01/2024-04/2024",
-        "features": [
-            "Built a responsive landing page using HTML, CSS, closely following a Figma design mockup, ensuring consistent branding across devices.",
-            "Supported an event with 20,000+ annual attendees, contributing to online presence and promotion of Canada's largest anime convention. "
-        ]
-    }
+  {
+    "id": "Ericsson",
+    "img": "/Images/Companies/ericsson.png",
+    "companyName": "Ericsson Canada Inc.",
+    "title": "Software Developer Intern",
+    "stack": "TypeScript · Node.js · Kubernetes",
+    "date": "09-12/2026",
+    "shortDate": "2026",
+    "features": [
+      "Developing cloud-native software services using TypeScript, Node.js, and Kubernetes."
+    ]
+  },
+  {
+    "id": "Beenox",
+    "img": "/Images/Companies/beenox.jpg",
+    "companyName": "Beenox (Activision) — Call of Duty",
+    "title": "Gameplay Programmer Intern",
+    "stack": "C++ · GSC",
+    "date": "01-08/2026",
+    "shortDate": "2026",
+    "features": [
+      "Implemented gameplay features in C++ and GSC across 18 tasks for upcoming and live Call of Duty titles within a large, shared codebase.",
+      "Extended and integrated existing gameplay systems, collaborating with QA to debug and fix bugs across C++ systems and GSC scripts."
+    ]
+  },
+  {
+    "id": "Teacher",
+    "img": "",
+    "companyName": "Jihao Studio",
+    "title": "Game Development Instructor (Contract)",
+    "stack": "Unity · C#",
+    "date": "09-12/2026",
+    "shortDate": "2026",
+    "features": [
+      "Taught students fundamental programming and 2D platformer game development using Unity and C#.",
+      "Mentored and collaborated with students during a game jam to build a 2D horror platformer."
+    ]
+  },
+  {
+    "id": "Otakuthon",
+    "img": "/Images/Companies/otakuthon.jpg",
+    "companyName": "Otakuthon",
+    "title": "Web Developer (Volunteer)",
+    "stack": "HTML · CSS · Figma",
+    "date": "01/2024-04/2024",
+    "shortDate": "2024",
+    "features": [
+      "Built a responsive landing page using HTML and CSS, closely following a Figma design mockup to ensure consistent branding across devices.",
+      "Supported an event with 20,000+ annual attendees, contributing to the online presence and promotion of Canada's largest anime convention."
+    ]
+  }
 ]

@@ -1,0 +1,18 @@
+.window-corner {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  color: var(--sienna-deep);
+  opacity: 0.76;
+}
+
+.window-corner--sage {
+  color: var(--sage);
+  opacity: 0.78;
+}
+
+.window-corner--tl { top: 8px; left: 8px; }
+.window-corner--tr { top: 8px; right: 8px; transform: scaleX(-1); }
+.window-corner--bl { bottom: 8px; left: 8px; transform: scaleY(-1); }
+.window-corner--br { bottom: 8px; right: 8px; transform: scale(-1); }

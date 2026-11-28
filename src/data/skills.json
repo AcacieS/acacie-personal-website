@@ -1,32 +1,42 @@
 [
-    {
-        "id": "Game",
-        "img": "/Images/Skills/game.svg",
-        "name": "Game",
-        "codeLanguages": "(C# (Unity)/ C++ (Unreal))"
-    },
-    {
-        "id": "Web",
-        "img": "/Images/Skills/web.webp",
-        "name": "Web",
-        "codeLanguages": "(JavaScript / Typescript / React / HTML / CSS)"
-    },
-    {
-        "id": "Data",
-        "name": "Data",
-        "img": "/Images/Skills/data.webp",
-        "codeLanguages": "(Python)"
-    },
-    {
-        "id": "Systems",
-        "name": "Systems",
-        "img": "/Images/Skills/system.png",
-        "codeLanguages": "(C / C++ / MIPS)"
-    },
-    {
-        "id": "Software",
-        "name": "Software",
-        "img": "/Images/Skills/software.png",
-        "codeLanguages": "(Java / OCaml)"
-    }
+  {
+    "id": "Game",
+    "name": "Game",
+    "label": "Game Engineering",
+    "img": "/Images/Skills/game.svg",
+    "codeLanguages": "C# (Unity) · C++ (Unreal) · GSC",
+    "note": "Gameplay systems, custom AI state machines, trajectory prediction, and live AAA Call of Duty tasks."
+  },
+  {
+    "id": "Fullstack",
+    "name": "Fullstack",
+    "label": "Fullstack",
+    "img": "/Images/Skills/web.webp",
+    "codeLanguages": "TypeScript · React · JavaScript · HTML/CSS · Tailwind",
+    "note": "Responsive frontends, real-time audio UIs, and convention landing pages."
+  },
+  {
+    "id": "Systems",
+    "name": "Systems",
+    "label": "Systems & OS",
+    "img": "/Images/Skills/system.png",
+    "codeLanguages": "C · C++ · MIPS Assembly",
+    "note": "Demand paging, LRU/LFU/LIFO distributed caches, pointer-based storage, and cache profiling."
+  },
+  {
+    "id": "Software",
+    "name": "Software",
+    "label": "Algorithms & 3D",
+    "img": "/Images/Skills/software.png",
+    "codeLanguages": "Java · Python (OpenGL) · OCaml",
+    "note": "Graph flow & MST optimization, OpenGL shadow mapping, and search indexing."
+  },
+  {
+    "id": "Data",
+    "name": "Data",
+    "label": "Data & Audio",
+    "img": "/Images/Skills/data.webp",
+    "codeLanguages": "Python · pandas · BeautifulSoup · Aubio",
+    "note": "Pitch extraction pipelines, NLP topic annotation, and cached web scraping."
+  }
 ]
