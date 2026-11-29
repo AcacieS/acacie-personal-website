@@ -6,6 +6,7 @@
     "highlight": "Real-Time Pitch Scoring",
     "language": "TypeScript, Python, Tailwind",
     "date": "11/2025",
+    "teamSize": 4,
     "img": "/Images/projects/okaraoke.png",
     "features": [
       "Built **OKaraoke**, turning YouTube links into karaoke with pitch scoring.",
@@ -49,6 +50,7 @@
     "highlight": "AI-powered digital wellbeing app with distraction interception",
     "language": "Kotlin, Cloudflare Workers AI",
     "date": "11/2026",
+    "teamSize": 4,
     "img": "/Images/projects/taptation.png",
     "features": [
       "Developed an Android overlay that intercepts users caught opening distracting apps via notification, with a post-catch flow to return to Taptation or continue with an additional **health penalty**.",
@@ -67,7 +69,7 @@
     "highlight": "Algorithm Visualizer",
     "language": "HTML/CSS, JavaScript",
     "date": "2024",
-    "img": "/Images/projects/doctor.png",
+    "img": "",
     "features": [
       "Built an interactive **Rubik's Cube** website with HTML, CSS, and JavaScript.",
       "Implemented dynamic **step-by-step instructions** and algorithm demos.",
@@ -84,7 +86,8 @@
     "subtitle": "Hackathon Travel Web App",
     "highlight": "Figma → MVP",
     "language": "HTML/CSS",
-    "date": "Hackathon",
+    "date": "01/2025",
+    "teamSize": 4,
     "img": "/Images/projects/restroomFinder.png",
     "features": [
       "Built a **restroom-finder web app** with filters for cost, accessibility, and cleanliness.",

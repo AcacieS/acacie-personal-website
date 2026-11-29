@@ -6,6 +6,7 @@
     "highlight": "600+ Annotated Posts",
     "language": "Python · pandas",
     "date": "12/2025",
+    "teamSize": 3,
     "features": [
       "Performed **open coding** on 200+ Reddit posts to design a **topic taxonomy**.",
       "Annotated **600+ posts** for movie-related topics with consistent labels.",
@@ -23,6 +24,7 @@
     "highlight": "AI-powered web app turning personal memories into museum exhibits",
     "language": "JavaScript, React, Node.js, PostgreSQL, Prisma, Gemini API",
     "date": "11/2026",
+    "teamSize": 1,
     "img": "",
     "features": [
       "Built a full-stack AI web to turn personal memories into museum exhibits.",
@@ -41,6 +43,7 @@
     "highlight": "Signal Processing",
     "language": "TypeScript, Python, Aubio",
     "date": "11/2025",
+    "teamSize": 4,
     "img": "/Images/projects/okaraoke.png",
     "features": [
       "Built **OKaraoke**, a website turning YouTube links into karaoke with lyric alignment and pitch scoring.",
@@ -60,6 +63,7 @@
     "highlight": "1h HTML Cache",
     "language": "Python · BeautifulSoup",
     "date": "11/2025",
+    "teamSize": 1,
     "features": [
       "Built a **Python scraper** using requests and BeautifulSoup to extract 5 trending news articles.",
       "Implemented **HTML caching** with 1-hour expiry and custom User-Agent headers.",

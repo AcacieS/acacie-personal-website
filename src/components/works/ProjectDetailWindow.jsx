@@ -1,6 +1,7 @@
 import WindowCorners from '../ornaments/WindowCorners';
 import FormattedText from '../ornaments/FormattedText';
 import ProjectMediaFrame from '../ornaments/ProjectMediaFrame';
+import TeamSizeBadge from '../ornaments/TeamSizeBadge';
 import './ProjectDetailWindow.css';
 
 function getLinkLabel(url) {
@@ -29,10 +30,13 @@ export default function ProjectDetailWindow({ project, category, onBack }) {
         >
           ← Back to {category}
         </button>
-        <span className="font-tech project-detail__stack">
-          {project.language}
-          {project.date ? ` · ${project.date}` : ''}
-        </span>
+        <div className="project-detail__bar-meta">
+          <span className="font-tech project-detail__stack">
+            {project.language}
+            {project.date ? ` · ${project.date}` : ''}
+          </span>
+          <TeamSizeBadge teamSize={project.teamSize} verbose />
+        </div>
       </div>
 
       <div className="project-detail__grid">

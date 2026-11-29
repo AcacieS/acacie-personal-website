@@ -1,4 +1,5 @@
 import ProjectMediaFrame from '../ornaments/ProjectMediaFrame';
+import TeamSizeBadge from '../ornaments/TeamSizeBadge';
 import './ProjectCard.css';
 
 export default function ProjectCard({ project, onOpen }) {
@@ -31,9 +32,14 @@ export default function ProjectCard({ project, onOpen }) {
           <div className="project-card__subtitle">{project.subtitle}</div>
         )}
 
-        {project.language && (
+        {(project.language || project.teamSize !== 0) && (
           <div className="project-card__language-row">
-            <span className="badge-sage project-card__language">{project.language}</span>
+            {project.language ? (
+              <span className="badge-sage project-card__language">{project.language}</span>
+            ) : (
+              <span />
+            )}
+            <TeamSizeBadge teamSize={project.teamSize} />
           </div>
         )}
       </div>

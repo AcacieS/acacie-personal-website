@@ -8,6 +8,13 @@
   border-bottom: 1px solid var(--hairline);
 }
 
+.project-detail__bar-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
 .project-detail__stack {
   font-size: 12px;
   color: var(--ink-muted);

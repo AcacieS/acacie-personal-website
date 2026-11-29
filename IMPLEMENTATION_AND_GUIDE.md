@@ -48,7 +48,8 @@ src/
       WindowCorners.jsx + .css        # Full Art Nouveau corner scroll ornaments for main windows
       NavButtonCorners.jsx + .css     # Clean 1/4-square corner brackets for navigation buttons
       ProjectMediaFrame.jsx + .css    # Framed project screenshot/GIF mat with typography fallback
-      FormattedText.jsx               # Parses **bold** markup in JSON strings
+      TeamSizeBadge.jsx + .css        # Right-aligned team size / solo collaboration badge with person icon
+      FormattedText.jsx               # Parses **bold** and \n line breaks in JSON strings
     home/
       HomeView.jsx + .css             # Home page grid orchestrator
       HeroWindow.jsx + .css           # Main Sienna hero window (identity, description, quote, CTAs)
@@ -172,6 +173,7 @@ Clicking either Featured Works card automatically slides to **Works** and opens 
   "highlight": "Winner · Best Design",
   "language": "C# (Unity)",
   "date": "11/2026",
+  "teamSize": 4,
   "img": "/Images/projects/myNewGame.png",
   "features": [
     "Built a custom **physics puzzle engine** in Unity and C#.",
@@ -188,6 +190,7 @@ Clicking either Featured Works card automatically slides to **Works** and opens 
 ```
 
 **Notes:**
+- `teamSize` is optional and defaults to `1` (`1 👤` on cards, `1 · Solo` in detail view) if omitted. Set it to a higher number (e.g., `"teamSize": 4`) for team projects, or `"teamSize": 0` to hide the badge.
 - `img` is optional—if omitted, the card renders a clean framed typography mat automatically.
 - `complete-features` is optional—if omitted, the detail window displays `features`.
 - Button labels (`Open GitHub ↗`, `Open Itch.io ↗`, `Open Devpost ↗`) are chosen automatically based on each URL in `links`.

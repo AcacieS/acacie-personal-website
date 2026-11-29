@@ -6,11 +6,12 @@
     "highlight": "Reusable State Machine",
     "language": "C# (Unity)",
     "date": "08/2026",
+    "teamSize": 20,
     "img": "/Images/projects/redRidingHood.png",
     "features": [
-      "Developed a 1v1 fighting game featuring a custom enemy AI with multiple attack behaviors, including grabbing, stunning, rolling, and charging.",
-      "Designed and implemented a reusable state machine system from scratch, supporting regular, sequential, and composite states, with a shared Context and Combo system for behavior transitions based on previous attack results.",
-      "Built customizable Requirement and Consideration systems to define, combine, and weight conditions, enabling the AI to dynamically select between available actions and behaviors."
+      "Developed a **1v1 fighting game** featuring a **custom enemy AI** with multiple attack behaviors, including grabbing, stunning, rolling, and charging.",
+      "Designed and implemented a **reusable state machine system from scratch**, supporting **regular, sequential, and composite states**, with a shared **Context and Combo system** for behavior transitions based on previous attack results.",
+      "Built **customizable Requirement and Consideration systems** to define, combine, and weight conditions, enabling the AI to **dynamically select between available actions and behaviors**."
     ],
     "links": [
       "https://murashki.itch.io/to-wound-the-waters",
@@ -24,6 +25,7 @@
     "highlight": "Top-4 Finalist · $1,000 USD",
     "language": "C# (Unity)",
     "date": "09/2025",
+    "teamSize": 3,
     "img": "/Images/projects/oisu.png",
     "features": [
       "**Top-4 finalist**; won **$1,000 USD**.",
@@ -48,10 +50,11 @@
     "highlight": "Trajectory Prediction",
     "language": "C++ / Blueprints (Unreal)",
     "date": "01/2026",
+    "teamSize": 4,
     "img": "/Images/projects/lightUp.png",
     "features": [
-      "Implemented projectile motion and a real-time trajectory prediction system with curve visualization and landing indicators.",
-      "Integrated lighting logic, particle effects, and 2D animation workflows within a 3D environment."
+      "Implemented **projectile motion** and a **real-time trajectory prediction system** with **curve visualization** and **landing indicators**.",
+      "Integrated **lighting logic**, **particle effects**, and **2D animation workflows** within a **3D environment**."
     ],
     "links": [
       "https://github.com/AcacieS/LightUp"
@@ -61,9 +64,10 @@
     "id": "tickAndStitch",
     "title": "Tick & Stitch",
     "subtitle": "3D Casual Game",
-    "highlight": "Led a 14-person team during a 4-day game development project",
+    "highlight": "Led a 14-person team for a 3D game featuring AI-driven NPCs and dynamic objectives.",
     "language": "C# (Unity)",
     "date": "07/2026–08/2026",
+    "teamSize": 14,
     "img": "/Images/projects/tickAndStitch.GIF",
     "features": [
       "Lead a **14-person team** over 4 days, coordinating tasks across **6 programmers, artists, and musicians**.",
@@ -79,6 +83,7 @@
     "highlight": "Procedurally generated fish inspection and mutation-detection gameplay",
     "language": "C# (Unity)",
     "date": "01/2026 - 04/2026",
+    "teamSize": 7,
     "img": "/Images/projects/toWoundTheWaters.png",
     "features": [
       "Developed a **Papers, Please-inspired puzzle horror game** with interactive fish inspection and mutation-detection gameplay.",
@@ -95,13 +100,15 @@
     "id": "herFeathersFire",
     "title": "her feathers fire",
     "subtitle": "2D Puzzle Game",
-    "highlight": "Published Build",
+    "highlight": "Point-and-click puzzles with enemy AI and sequential interactions",
     "language": "C# (Unity)",
     "date": "01/2026",
+    "teamSize": 8,
     "img": "/Images/projects/herFeathersFire.png",
     "features": [
-      "Built **State Machine AI** behaviors and combat states in Unity.",
-      "Implemented randomized **BlackMarket** progression elements."
+      "Developed a **point-and-click puzzle game** where players control a crow to help a witch escape from a pursuing enemy through environmental interactions.",
+      "Implemented **interactive object mechanics** requiring players to trigger actions in a specific sequence to assist the witch and impede the enemy.",
+      "Designed enemy AI behaviors including **patrolling, idle movement, and navigation**, creating dynamic interactions throughout puzzle progression."
     ],
     "links": [
       "https://acaciesong.itch.io/her-feathers-fire"
@@ -114,6 +121,7 @@
     "highlight": "Bullet hell game with custom enemy AI and boss mechanics",
     "language": "C# (Unity)",
     "date": "01/2025 - 04/2025",
+    "teamSize": 7,
     "img": "/Images/projects/lostInHell.png",
     "features": [
       "Built combat systems, including **player attacks**, projectile mechanics, hit detection, and enemy health.",
@@ -132,6 +140,7 @@
     "highlight": "Custom Hierarchical Task Network (HTN) planner built from scratch",
     "language": "C# (Unity)",
     "date": "11/2025 - 12/2025",
+    "teamSize": 1,
     "img": "",
     "features": [
       "Built a custom **HTN-based enemy AI** with perception, idle, foraging, and combat behaviors.",
@@ -150,6 +159,7 @@
     "highlight": "Top 40% of 2,297 entries in a global game jam",
     "language": "C# (Unity)",
     "date": "08/2025",
+    "teamSize": 11,
     "img": "/Images/projects/lastEncore.png",
     "features": [
       "Collaborated with an **11-person team** (7 artists, 1 sound designer, and 3 programmers) to develop a rhythm game.",
@@ -168,6 +178,7 @@
     "highlight": "Horror game built around randomized enemy interactions and defensive gameplay",
     "language": "C# (Unity)",
     "date": "12/2024",
+    "teamSize": 8,
     "img": "/Images/projects/noPeeking.gif",
     "features": [
       "Designed and developed a **themed horror game** centered on defending yourself inside a washroom stall.",
@@ -184,7 +195,8 @@
     "subtitle": "3D Pathfinding Simulation",
     "highlight": "Custom RVG and A* pathfinding with terrain-aware navigation",
     "language": "C# (Unity)",
-    "date": "",
+    "date": "10/2025",
+    "teamSize": 1,
     "img": "",
     "features": [
       "Built a **3D dynamic pathfinding system** using Reduced Visibility Graph (RVG) and **A* search from scratch** in Unity.",
@@ -203,6 +215,7 @@
     "highlight": "4th place in Tencent Hackathon",
     "language": "C# (Unity)",
     "date": "08/2025",
+    "teamSize": 3,
     "img": "/Images/projects/chasingLight.png",
     "features": [
       "Awarded **4th place** in the Tencent Hackathon among international teams.",
@@ -217,9 +230,10 @@
     "id": "resize",
     "title": "Res(E)ize",
     "subtitle": "2D Mini Game",
-    "highlight": "GMTK Game Jam 2024 team project",
+    "highlight": "Developed mini-game mechanics as part of a 13-person GMTK Game Jam team.",
     "language": "C# (Unity)",
     "date": "08/2024",
+    "teamSize": 13,
     "img": "/Images/projects/resize.png",
     "features": [
       "Collaborated with **2 other programmers** in a **13-person team** (9 artists, 1 sound designer) during GMTK Game Jam 2024.",
@@ -238,6 +252,7 @@
     "highlight": "Top 37% of 9,592 entries in a game jam",
     "language": "C# (Unity)",
     "date": "07/2025 - 08/2025",
+    "teamSize": 7,
     "img": "/Images/projects/aeki.png",
     "features": [
       "Built a **grid-based placement system** for interactive map design with intuitive drag-and-drop mechanics.",
@@ -252,9 +267,10 @@
     "id": "timberedMind",
     "title": "Timbered Mind",
     "subtitle": "2D Adventure Combat Game",
-    "highlight": "Brackeys Game Jam project featuring FSM enemy AI and multi-phase boss combat",
+    "highlight": "Game featuring FSM enemy AI and multi-phase boss combat",
     "language": "C# (Unity)",
     "date": "09/2024",
+    "teamSize": 8,
     "img": "/Images/projects/timberingMind.png",
     "features": [
       "Created a **player vs. enemies combat game** with a multi-phase boss battle.",
@@ -271,9 +287,10 @@
     "id": "pigToHuman",
     "title": "Pig To Human",
     "subtitle": "2D Game | Educational Game Jam",
-    "highlight": "**Mentored and coordinated students** to collaboratively develop a playable 2D Unity game",
+    "highlight": "Mentored students in developing a playable 2D Unity game.",
     "language": "C# (Unity)",
     "date": "12/2025",
+    "teamSize": 9,
     "img": "/Images/projects/pigToHuman.png",
     "features": [
       "**Guided students through a game jam**, coordinating collaborative development across **game programming, art, and gameplay design** to deliver a playable 2D game.",
@@ -288,9 +305,10 @@
     "id": "messageBeyondSunDial",
     "title": "Message Beyond Sun Dial",
     "subtitle": "3D Casual Game",
-    "highlight": "Interactive letter-delivery gameplay featuring a handheld clock and on-demand map navigation",
+    "highlight": "Letter-delivery gameplay featuring clock and map mechanics.",
     "language": "C# (Unity)",
     "date": "01/2025",
+    "teamSize": 8,
     "img": "/Images/projects/messageBeyondSunDial.png",
     "features": [
       "Developed a **3D letter-delivery gameplay experience** where players navigate a map to deliver letters to houses.",
@@ -305,9 +323,10 @@
     "id": "mush",
     "title": "Mush",
     "subtitle": "2D Platformer Puzzle Game",
-    "highlight": "Puzzle-platforming gameplay built around mushroom transformation, projection, and bounce mechanics",
+    "highlight": "Mushroom-based puzzle platforming with transformation mechanics.",
     "language": "C# (Unity)",
     "date": "08/2024",
+    "teamSize": 6,
     "img": "/Images/projects/mush.png",
     "features": [
       "Developed a **2D platformer puzzle game** featuring a mushroom character with a projection-based movement mechanic.",
@@ -325,6 +344,7 @@
     "highlight": "Solo-developed game exploring gameplay programming, design, and visual art",
     "language": "C# (Unity)",
     "date": "02/2024",
+    "teamSize": 1,
     "img": "/Images/projects/revengeMother.jpg",
     "features": [
       "Solo-developed a beer-serving simulation game involving operating machines to prepare drinks and serve customers.",
@@ -342,6 +362,7 @@
     "highlight": "First game project, exploring gameplay programming and interactive puzzle design in Unity",
     "language": "C# (Unity)",
     "date": "01/2024",
+    "teamSize": 8,
     "img": "/Images/projects/getOut.jpg",
     "features": [
       "Developed a **3D puzzle game** where players collect **animated blocks** and place them in designated positions to unlock and progress through levels.",

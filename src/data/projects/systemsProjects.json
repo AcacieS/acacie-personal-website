@@ -5,6 +5,7 @@
     "subtitle": "OS Memory Management Module",
     "highlight": "~30% Fewer Page Faults",
     "language": "C",
+    "teamSize": 1,
     "date": "04/2025",
     "features": [
       "Added **demand paging** to a simulated OS shell, loading pages on demand.",
